@@ -1,0 +1,2 @@
+# Indice documentación sobre RHEL
+[[]]
