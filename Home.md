@@ -1,2 +1,10 @@
-# Indice documentación sobre RHEL
-[[]]
+# RHELDocu — Página principal de la Wiki
+
+Bienvenido a la documentación de RHELDocu. Esta wiki contiene guías, procedimientos y notas prácticas para la administración de sistemas Red Hat Enterprise Linux.
+
+Índice
+- [[Comandos básicos shell]]
+- [[Procesos]]
+- [[Usuarios y grupos]]
+- [[Variables]]
+- [[VIM]]
