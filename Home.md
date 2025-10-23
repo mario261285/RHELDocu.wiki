@@ -4,7 +4,10 @@ Bienvenido a la documentación de RHELDocu. Esta wiki contiene guías, procedimi
 
 Índice
 - [[Comandos básicos shell]]
-- [[Procesos]]
-- [[Usuarios y grupos]]
-- [[Variables]]
 - [[VIM]]
+- [[Variables]]
+- [[Usuarios y grupos]]
+- [[Procesos]]
+
+
+
