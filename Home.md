@@ -5,7 +5,7 @@ Bienvenido a la documentación de RHELDocu. Esta wiki contiene guías, procedimi
 Índice
 - [[Comandos básicos shell]]
 - [[VIM]]
-- [[Variables]]
+- [[Variables y Alias]]
 - [[Usuarios y grupos]]
 - [[Procesos]]
 
