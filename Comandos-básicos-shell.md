@@ -4,6 +4,26 @@
 - **Ctrl+R**: Busca comandos previos en el historial de la shell. Pulsa varias veces para avanzar hacia atrás en el historial.
 - **!comando**: Ejecuta el último comando que empiece con "comando".
 
+### Comando Find
+
+| Objetivo | Comando | Descripción |
+| :--- | :--- | :--- |
+| **Por Nombre (Sensible a Mayús.)** | `find . -name "archivo.txt"` | Busca en el directorio actual (`.`) por nombre exacto. |
+| **Por Nombre (Insensible a Mayús.)** | `find /home -iname "imagen.jpg"` | Busca en `/home` ignorando mayúsculas/minúsculas. |
+| **Por Extensión** | `find /var -name "*.log"` | Busca todos los archivos `.log` en `/var`. |
+| **Solo Directorios** | `find . -type d -name "config*"` | Busca directorios (`-type d`) cuyos nombres empiecen por `config`. |
+| **Solo Archivos** | `find /etc -type f -name "*.conf"` | Busca archivos (`-type f`) que terminan en `.conf`. |
+| **Por Tamaño (Mayor a 10MB)** | `find . -size +10M` | Busca archivos de más de 10 Megabytes. (Usa `k` para KB, `G` para GB). |
+
+### Opción `-exec`
+
+El verdadero potencial de `find` es ejecutar comandos sobre los resultados de la búsqueda usando la opción `-exec`.
+
+| Acción | Comando | Ejemplo de Uso |
+| :--- | :--- | :--- |
+| **Eliminar Archivos** | `find . -name "*.bak" -delete` | Elimina todos los archivos de respaldo (`.bak`). **¡Cuidado\!** |
+| **Ejecutar Comando** | `find . -type f -exec chmod +x {} \;` | Otorga permiso de ejecución a todos los archivos encontrados (`{}` es el placeholder del archivo; `\;` finaliza el comando). |
+
 ## Enlaces simbólicos
 
 ### Enlaces duros (Hard link)
