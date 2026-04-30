@@ -10,6 +10,7 @@ Bienvenido a la documentación de RHELDocu. Esta wiki contiene guías, procedimi
 - [[Procesos]]
 - [[Servicios]]
 - [[SSH Seguro]]
+- [[Gestión de Logs de Sistema]]
 
 
 
