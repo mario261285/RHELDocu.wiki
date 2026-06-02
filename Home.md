@@ -11,6 +11,7 @@ Bienvenido a la documentación de RHELDocu. Esta wiki contiene guías, procedimi
 - [[Servicios]]
 - [[SSH Seguro]]
 - [[Gestión de Logs de Sistema]]
+- [[Gestion basica de Red del sistema]]
 
 
 
