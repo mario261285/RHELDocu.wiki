@@ -12,6 +12,7 @@ Bienvenido a la documentación de RHELDocu. Esta wiki contiene guías, procedimi
 - [[SSH Seguro]]
 - [[Gestión de Logs de Sistema]]
 - [[Gestion basica de Red del sistema]]
+- [[Transferencia de archivos]]
 
 
 
