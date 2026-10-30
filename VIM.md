@@ -62,6 +62,9 @@
 - `:split` o `:sp`: Divide la ventana horizontalmente.
 - `:vsplit` o `:vsp`: Divide la ventana verticalmente.
 - `Ctrl+w w`: Cambia entre ventanas.
+- `Ctrl+w c`: Cierra vista ventanas.
+- `:term`: Abre terminal en ventana dividida.
+-- `exit`: Sale de la terminal 
 - `:tabnew archivo.txt`: Abre archivo en una pestaña nueva.
 - `gt` / `gT`: Siguiente/anterior pestaña.
 
