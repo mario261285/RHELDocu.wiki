@@ -34,7 +34,7 @@ El gestor de paquetes `rpm` se utiliza de forma exclusiva para realizar consulta
 
 | Comando | Tipo de Consulta | Aplicación Práctica |
 | :--- | :--- | :--- |
-| `rpm -qa` | **Query All** | Lista la totalidad de los paquetes instalados en el sistema operativo. |
+| `rpm -qa` `dnf list installed| sort` | **Query All** | Lista la totalidad de los paquetes instalados en el sistema operativo. |
 | `rpm -qf /etc/yum.repos.d` | **Query File** | Determina qué paquete instaló o es dueño de un archivo o directorio específico. |
 | `rpm -qi dnf` | **Query Info** | Extrae los metadatos de un paquete instalado (versión, arquitectura, firma digital, fecha de instalación). |
 | `rpm -ql dnf \| head -n 10` | **Query List** | Muestra las rutas absolutas de los archivos instalados por el paquete (limitado a las primeras 10 líneas). |
